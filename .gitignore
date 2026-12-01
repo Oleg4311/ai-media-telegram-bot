@@ -3,3 +3,6 @@ dist
 .env
 data
 *.log
+.claude/
+__pycache__/
+*.pyc
