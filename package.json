@@ -33,5 +33,14 @@
     "prisma": "^6.16.2",
     "ts-node": "^10.9.2",
     "typescript": "^5.9.2"
+  },
+  "overrides": {
+    "@nestjs/cli": {
+      "glob": "^14.0.7"
+    },
+    "@prisma/config": {
+      "effect": "^3.22.2",
+      "deepmerge-ts": "^8.0.0"
+    }
   }
 }
